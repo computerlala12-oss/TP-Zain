@@ -1,0 +1,6 @@
+{
+  "name": "TP 3D Runner",
+  "description": "An endless 3D subway runner game built with Three.js WebGL and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
